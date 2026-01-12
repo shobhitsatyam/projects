@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 0px;
+        }
+
+        .container1{
+            width: 20%;
+            height: 60%;
+            background-color: rgb(129, 129, 129);
+            display: grid;
+            grid-template-columns: 1fr ;
+            grid-template-rows: 1fr 1fr 1fr;
+            overflow: hidden;
+            transition: all 0.5s linear;
+        }
+        .container2{
+            width: 20%;
+            height: 60%;
+            background-color: rgb(129, 129, 129);
+            display: grid;
+            grid-template-columns: 1fr ;
+            grid-template-rows: 1fr 1fr 1fr;
+            overflow: hidden;
+            transition: all .5s linear;
+        }
+
+        .container3{
+            width: 20%;
+            height: 60%;
+            background-color: rgb(129, 129, 129);
+            display: grid;
+            grid-template-columns: 1fr ;
+            grid-template-rows: 1fr 1fr 1fr;
+            overflow: hidden;
+            transition: all .5s linear;
+        }
+
+        .one {
+            border-radius: 5px;
+            margin: 5px;
+            background-image: url("car1.jfif");
+            background-position: center;
+            background-size: cover;
+        }
+
+        .two {
+            border-radius: 5px;
+            margin: 5px;
+            background-image: url("car2.jfif");
+            background-position: center;
+            background-size: cover;
+        }
+
+        .three {
+            border-radius: 5px;
+            margin: 5px;
+            background-image: url("car3.jfif");
+            background-position: center;
+            background-size: cover;
+        }
+
+        .four {
+            border-radius: 5px;
+            margin: 5px;
+            background-image: url("car4.jfif");
+            background-position: center;
+            background-size: cover;
+        }
+
+        .five {
+            border-radius: 5px;
+            margin: 5px;
+            background-image: url("car5.jfif");
+            background-position: center;
+            background-size: cover;
+        }
+
+        .six {
+            border-radius: 5px;
+            margin: 5px;
+            background-image: url("car6.jfif");
+            background-position: center;
+            background-size: cover;
+        }
+
+        .seven {
+            border-radius: 5px;
+            margin: 5px;
+            background-image: url("car7.jfif");
+            background-position: center;
+            background-size: cover;
+        }
+
+        .eight {
+            border-radius: 5px;
+            margin: 5px;
+            background-image: url("car8.jfif");
+            background-position: center;
+            background-size: cover;
+        }
+
+        .nine {
+            border-radius: 5px;
+            margin: 5px;
+            background-image: url("car9.jfif");
+            background-position: center;
+            background-size: cover;
+        }
+
+        .container1:has(.one:hover){
+            grid-template-rows: 2fr .5fr .5fr;
+        }
+        .container1:has(.two:hover){
+            grid-template-rows: .5fr 2fr .5fr;
+        }
+        .container1:has(.three:hover){
+            grid-template-rows: .5fr .5fr 2fr;
+        }
+
+        .container2:has(.four:hover){
+            grid-template-rows: 2fr .5fr .5fr;
+        }
+        .container2:has(.five:hover){
+            grid-template-rows: .5fr 2fr .5fr;
+        }
+        .container2:has(.six:hover){
+            grid-template-rows: .5fr .5fr 2fr;
+        }
+
+        .container3:has(.seven:hover){
+            grid-template-rows: 2fr .5fr .5fr;
+        }
+        .container3:has(.eight:hover){
+            grid-template-rows: .5fr 2fr .5fr;
+        }
+        .container3:has(.nine:hover){
+            grid-template-rows: .5fr .5fr 2fr;
+        }
+
+
+
+
+
+
+
+    </style>
+</head>
+
+<body>
+    <div class="container1">
+        <div class="one"></div>
+        <div class="two"></div>
+        <div class="three"></div>
+    </div>
+    <div class="container2">
+        <div class="four"></div>
+        <div class="five"></div>
+        <div class="six"></div>
+    </div>
+    <div class="container3">
+        <div class="seven"></div>
+        <div class="eight"></div>
+        <div class="nine"></div>
+    </div>
+</body>
+
+</html>
